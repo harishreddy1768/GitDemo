@@ -15,3 +15,5 @@ git pull origin main
 git push:
 git status
 git add (path) or git add .
+git commit -m "message"
+git push
